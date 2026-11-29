@@ -38,6 +38,14 @@ To update the picker to its latest version:
 git submodule update --remote rex-agent-launcher
 ```
 
+`rex-config` pins the picker to an exact commit, so commit the new pointer for
+other clones to pick it up:
+
+```bash
+git add rex-agent-launcher
+git commit -m "Update rex-agent-launcher to latest"
+```
+
 ## iOS Settings
 
 ### Interface
