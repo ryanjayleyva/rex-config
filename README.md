@@ -10,8 +10,32 @@ Read more: [Will Rex replace my WezTerm and Herdr terminal workflow?](https://rj
 ## Layout
 
 ```text
-init.lua            # entry point, loads the modules under config/
-config/keymaps.lua  # key bindings
+init.lua              # entry point, loads the modules under config/
+config/keymaps.lua    # key bindings
+config/actions/       # single-agent launchers (Pi, Claude Code, OpenCode)
+rex-agent-launcher/   # git submodule: agent picker (popup or pane)
+```
+
+## Setup
+
+The agent picker is a git submodule, so clone with `--recurse-submodules`:
+
+```bash
+git clone --recurse-submodules git@github.com:ryanjayleyva/rex-config.git
+```
+
+If you already cloned without it:
+
+```bash
+git submodule update --init
+```
+
+Then validate and reload (see [CLI Commands](#cli-commands)).
+
+To update the picker to its latest version:
+
+```bash
+git submodule update --remote rex-agent-launcher
 ```
 
 ## iOS Settings
@@ -60,6 +84,8 @@ The prefix is `ctrl+a`. Chords are written `ctrl+a>key`.
 | Panes    | `ctrl+a>x`                                 | close the focused pane                    |
 | Panes    | `ctrl+a>h` `ctrl+a>j` `ctrl+a>k` `ctrl+a>l`| focus left, down, up, right               |
 | Resize   | `ctrl+a>r`, then `h` `j` `k` `l`, `ctrl+q` | enter resize mode, resize, exit mode      |
+| Agents   | `ctrl+a>shift+p` `shift+c` `shift+o`       | launch Pi, Claude Code, OpenCode          |
+| Agents   | `ctrl+a>shift+y` `ctrl+a>shift+u`          | agent picker as a popup, in a right pane  |
 
 `ctrl+q` leaves only the current key mode, while `esc` leaves every mode.
 
