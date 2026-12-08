@@ -7,9 +7,7 @@ Read more: [Will Rex replace my WezTerm and Herdr terminal workflow?](https://rj
 
 ![Rex preview](assets/rex-preview.webp)
 
-## iOS Settings
-
-### Interface
+## Interface
 
 - `Toolbar layout` = `Left`
 - `Toolbar behavior` = `Hidden`
