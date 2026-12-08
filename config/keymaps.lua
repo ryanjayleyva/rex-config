@@ -54,3 +54,8 @@ rex.bind("ctrl+b>x", "pane.close")
 
 -- Toggle pane zoom
 rex.bind("ctrl+b>z", "pane.zoom")
+
+-- Agent launcher
+rex.bind("ctrl+a>shift+p", "launch_pi")
+rex.bind("ctrl+a>shift+c", "launch_claude_code")
+rex.bind("ctrl+a>shift+o", "launch_opencode")
