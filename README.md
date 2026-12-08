@@ -78,41 +78,26 @@ Import the kasumi theme into Rex.
 
 ## Keybindings
 
-The prefix is `ctrl+a`. Chords are written `ctrl+a>key`.
+The prefix is `ctrl+b` (tmux-style). Chords are written `ctrl+b>key`. The agent
+launchers live under a separate `ctrl+a` prefix.
 
-| Area     | Binding                                    | Action                                    |
-| -------- | ------------------------------------------ | ----------------------------------------- |
-| Sessions | `s` `]` `[`                                | new, next, previous                       |
-| Sessions | `shift+r` `shift+q`                        | rename, close                             |
-| Sessions | `cmd+k`                                    | switch (client default)                   |
-| Windows  | `shift+n` `shift+x` `f`                    | new, close, toggle fullscreen             |
-| Tabs     | `t` `n` `p` `shift+m`                      | new, next, previous, move to new window   |
-| Panes    | `shift+\` (`\|`) `-`                       | split right, split down                   |
-| Panes    | `ctrl+a` `ctrl+a`                          | send a literal `ctrl+a` to the pane       |
-| Panes    | `ctrl+a>x`                                 | close the focused pane                    |
-| Panes    | `ctrl+a>h` `ctrl+a>j` `ctrl+a>k` `ctrl+a>l`| focus left, down, up, right               |
-| Resize   | `ctrl+a>r`, then `h` `j` `k` `l`, `ctrl+q` | enter resize mode, resize, exit mode      |
-| Agents   | `ctrl+a>shift+p` `shift+c` `shift+o`       | launch Pi, Claude Code, OpenCode          |
-| Agents   | `ctrl+a>shift+y` `ctrl+a>shift+u`          | agent picker as a popup, in a right pane  |
-
-`ctrl+q` leaves only the current key mode, while `esc` leaves every mode.
-
-The default client bindings `cmd+t`, `cmd+w`, `cmd+d`, `shift+cmd+d`, and
-`cmd+n` are unbound. `cmd+k` is kept as the session switcher.
-
-## CLI Commands
-
-Validate the configuration with the CLI
-
-```bash
-rex config check
-```
-
-Reload the configuration with the CLI
-
-```bash
-rex config reload
-```
+| Area     | Binding                                  | Action                                      |
+| -------- | ---------------------------------------- | ------------------------------------------- |
+| Sessions | `ctrl+b>shift+;` (`:`)                   | new                                         |
+| Sessions | `ctrl+b>s`                               | switch                                      |
+| Sessions | `ctrl+b>n` `ctrl+b>p`                    | next, previous                              |
+| Sessions | `ctrl+b>shift+4` (`$`) `ctrl+b>d`        | rename, close                               |
+| Windows  | `ctrl+b>shift+n` `shift+x` `f`           | new, close, toggle fullscreen               |
+| Tabs     | `ctrl+b>c` `ctrl+b>shift+m`              | new, move to new window                     |
+| Panes    | `ctrl+b>shift+5` (`%`) `shift+'` (`"`)   | split right, split down                     |
+| Panes    | `ctrl+b>h` `j` `k` `l`                   | focus left, down, up, right                 |
+| Panes    | `ctrl+b>x` `ctrl+b>z`                    | close, toggle zoom                          |
+| Panes    | `ctrl+b>ctrl+b`                          | send a literal `ctrl+b` to the pane         |
+| Resize   | `ctrl+b>r`, then `h` `j` `k` `l`         | enter resize mode, resize                   |
+| Agents   | `ctrl+a>shift+p` `shift+c` `shift+o`     | launch Pi, Claude Code, OpenCode            |
+| Agents   | `ctrl+a>shift+u`                         | agent picker as a popup                     |
+| Agents   | `ctrl+a>shift+y`                         | agent picker in a right pane                |
+| Agents   | `ctrl+a>shift+b`                         | agent session browser                       |
 
 Thank you to Superlogical for the
 [Rex](https://www.superlogical.com/rex/docs/installation) beta access.
