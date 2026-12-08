@@ -55,7 +55,6 @@ launchers live under a separate `ctrl+a` prefix.
 | Panes    | `ctrl+b>x` `ctrl+b>z`                    | close, toggle zoom                          |
 | Panes    | `ctrl+b>ctrl+b`                          | send a literal `ctrl+b` to the pane         |
 | Resize   | `ctrl+b>r`, then `h` `j` `k` `l`         | enter resize mode, resize                   |
-| Agents   | `ctrl+a>shift+p` `shift+c` `shift+o`     | launch Pi, Claude Code, OpenCode            |
 | Agents   | `ctrl+a>shift+u`                         | agent picker as a popup                     |
 | Agents   | `ctrl+a>shift+y`                         | agent picker in a right pane                |
 | Agents   | `ctrl+a>shift+b`                         | agent session browser                       |
