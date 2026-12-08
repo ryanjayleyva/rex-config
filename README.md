@@ -7,45 +7,6 @@ Read more: [Will Rex replace my WezTerm and Herdr terminal workflow?](https://rj
 
 ![Rex preview](assets/rex-preview.webp)
 
-## Layout
-
-```text
-init.lua              # entry point, loads the modules under config/
-config/keymaps.lua    # key bindings
-config/actions/       # single-agent launchers (Pi, Claude Code, OpenCode)
-rex-agent-launcher/   # git submodule: agent picker (popup or pane)
-```
-
-## Setup
-
-The agent picker is a git submodule, so clone with `--recurse-submodules`:
-
-```bash
-git clone --recurse-submodules git@github.com:ryanjayleyva/rex-config.git
-```
-
-If you already cloned without it:
-
-```bash
-git submodule update --init
-```
-
-Then validate and reload (see [CLI Commands](#cli-commands)).
-
-To update the picker to its latest version:
-
-```bash
-git submodule update --remote rex-agent-launcher
-```
-
-`rex-config` pins the picker to an exact commit, so commit the new pointer for
-other clones to pick it up:
-
-```bash
-git add rex-agent-launcher
-git commit -m "Update rex-agent-launcher to latest"
-```
-
 ## iOS Settings
 
 ### Interface
