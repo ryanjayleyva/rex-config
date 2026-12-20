@@ -1,5 +1,9 @@
 # Rex Personal Configuration
 
+> [!NOTE]
+> This repository is archived. The agent launcher now lives in
+> [rex-agent-launcher](https://github.com/ryanjayleyva/rex-agent-launcher).
+
 Personal config for testing, tweaking, and exploring
 [Rex beta](https://www.superlogical.com/rex/docs/installation).
 
