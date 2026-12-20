@@ -5,7 +5,7 @@ Personal config for testing, tweaking, and exploring
 
 Read more: [Will Rex replace my WezTerm and Herdr terminal workflow?](https://rjleyva.com/posts/rex/will-rex-replace-my-wezterm-and-herdr-terminal-workflow/)
 
-![Rex preview](assets/rex-preview.webp)
+![Rex preview](assets/rex-config-overview.png)
 
 ## Interface
 
